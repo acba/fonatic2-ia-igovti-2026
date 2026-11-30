@@ -16,4 +16,4 @@ Apresentação no **2º Fórum Nacional de Auditoria de TIC (FONATIC 2)** com os
 
 Os dados são autodeclarados pelas organizações avaliadas e não foram validados individualmente. O bloco de IA tem caráter diagnóstico e não compõe a nota do iGovTI.
 
-**Autor:** Augusto Almeida, Coordenadoria de Auditoria em Políticas Públicas de TI (CAD-TI), TCE-RJ.
+**Elaboração:** Coordenadoria de Auditoria em Políticas Públicas de TI (CAD-TI), TCE-RJ.
